@@ -55,6 +55,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - `--checksigs` now works when the SSH user is trusted by the target. It was
   ignored before, so deployments that pass it with unsigned paths will now
   fail. (#419)
+- `deploy` now accepts a quoted node name without a profile, such as
+  `.#"example.com"`, and a node name that is a number, such as `.#42`. Both
+  failed with "Unrecognized node or token encountered". (#421)
 
 ## [1.0.0] - 2026-10-19
 
